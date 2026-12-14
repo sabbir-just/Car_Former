@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+.idea/
+.vscode/
+
+# Experiment outputs (large / regenerable)
+cache/
+runs/
+results/
+logs/
+*.pt
+*.pth
+*.zip
+*.pkl
+
+# nuScenes data (never commit)
+v1.0-*/
+nuscenes/
+data/
+
+# OS
+.DS_Store
+Thumbs.db
