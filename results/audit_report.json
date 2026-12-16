@@ -1,0 +1,545 @@
+{
+  "suitable_for_paper": true,
+  "critical_failures": [],
+  "counts": {
+    "PASS": 80,
+    "NOT_IMPLEMENTED": 7,
+    "UNVERIFIABLE": 2
+  },
+  "checks": [
+    {
+      "check": "velocity: constant-velocity track",
+      "status": "PASS",
+      "critical": true,
+      "detail": ""
+    },
+    {
+      "check": "velocity: track start falls back to 0 / invalid",
+      "status": "PASS",
+      "critical": true,
+      "detail": ""
+    },
+    {
+      "check": "velocity: future positions do not change past values",
+      "status": "PASS",
+      "critical": true,
+      "detail": ""
+    },
+    {
+      "check": "velocity: dt=0 and dt=3 s rejected",
+      "status": "PASS",
+      "critical": true,
+      "detail": ""
+    },
+    {
+      "check": "velocity: uses true dt",
+      "status": "PASS",
+      "critical": true,
+      "detail": ""
+    },
+    {
+      "check": "velocity: previous annotation of another instance rejected",
+      "status": "PASS",
+      "critical": true,
+      "detail": ""
+    },
+    {
+      "check": "exact frames: at frame 2, missing frame 1 is NOT replaced by frame 0 (age 0)",
+      "status": "PASS",
+      "critical": true,
+      "detail": "velocity from frame 0 uses dt=1.0 s"
+    },
+    {
+      "check": "exact frames: gap velocity uses the true 1.0 s difference",
+      "status": "PASS",
+      "critical": true,
+      "detail": ""
+    },
+    {
+      "check": "exact frames: at frame 3 the previous keyframe is frame 2 (age 1, not 2)",
+      "status": "PASS",
+      "critical": true,
+      "detail": ""
+    },
+    {
+      "check": "exact frames: frame 1 is unavailable for the gapped object",
+      "status": "PASS",
+      "critical": true,
+      "detail": ""
+    },
+    {
+      "check": "future labels: entrant appears exactly from its first annotated frame",
+      "status": "PASS",
+      "critical": true,
+      "detail": "[3, 3, 2, 3, 3, 3, 3]"
+    },
+    {
+      "check": "future labels: aligned to timestamps (static object fixed in anchor frame)",
+      "status": "PASS",
+      "critical": true,
+      "detail": ""
+    },
+    {
+      "check": "leakage: changing annotations after t leaves all inputs at t unchanged",
+      "status": "PASS",
+      "critical": true,
+      "detail": ""
+    },
+    {
+      "check": "latency: snapshot holds objects present at t-d only (keeps leaver, excludes entrant)",
+      "status": "PASS",
+      "critical": true,
+      "detail": "[(2.0, 3.0), (3.0, 8.0), (8.0, -5.0)]"
+    },
+    {
+      "check": "false positives: added by the simulator",
+      "status": "PASS",
+      "critical": true,
+      "detail": "20 added"
+    },
+    {
+      "check": "corruption: same seed gives identical features",
+      "status": "PASS",
+      "critical": true,
+      "detail": ""
+    },
+    {
+      "check": "false positives: measurement noise applies to them too (no zero-inconsistency fingerprint)",
+      "status": "PASS",
+      "critical": true,
+      "detail": "24 tokens"
+    },
+    {
+      "check": "association: single-frame error changes velocity, not current position",
+      "status": "PASS",
+      "critical": true,
+      "detail": ""
+    },
+    {
+      "check": "fragmentation: resets age and velocity validity",
+      "status": "PASS",
+      "critical": true,
+      "detail": ""
+    },
+    {
+      "check": "dropout p=0.2 temporal=True: marginal and persistence",
+      "status": "PASS",
+      "critical": true,
+      "detail": "marginal 0.201, P(miss|miss) 0.703"
+    },
+    {
+      "check": "noise temporal=True: unit variance and lag-1 correlation",
+      "status": "PASS",
+      "critical": true,
+      "detail": "corr 0.802"
+    },
+    {
+      "check": "false-positive slots alive half of the time (temporal=True)",
+      "status": "PASS",
+      "critical": true,
+      "detail": "0.500"
+    },
+    {
+      "check": "dropout p=0.2 temporal=False: marginal and persistence",
+      "status": "PASS",
+      "critical": true,
+      "detail": "marginal 0.200, P(miss|miss) 0.199"
+    },
+    {
+      "check": "noise temporal=False: unit variance and lag-1 correlation",
+      "status": "PASS",
+      "critical": true,
+      "detail": "corr 0.001"
+    },
+    {
+      "check": "false-positive slots alive half of the time (temporal=False)",
+      "status": "PASS",
+      "critical": true,
+      "detail": "0.499"
+    },
+    {
+      "check": "dropout p=0.5 temporal=True: marginal and persistence",
+      "status": "PASS",
+      "critical": true,
+      "detail": "marginal 0.499, P(miss|miss) 0.700"
+    },
+    {
+      "check": "noise temporal=True: unit variance and lag-1 correlation",
+      "status": "PASS",
+      "critical": true,
+      "detail": "corr 0.802"
+    },
+    {
+      "check": "false-positive slots alive half of the time (temporal=True)",
+      "status": "PASS",
+      "critical": true,
+      "detail": "0.500"
+    },
+    {
+      "check": "dropout p=0.5 temporal=False: marginal and persistence",
+      "status": "PASS",
+      "critical": true,
+      "detail": "marginal 0.501, P(miss|miss) 0.503"
+    },
+    {
+      "check": "noise temporal=False: unit variance and lag-1 correlation",
+      "status": "PASS",
+      "critical": true,
+      "detail": "corr 0.001"
+    },
+    {
+      "check": "false-positive slots alive half of the time (temporal=False)",
+      "status": "PASS",
+      "critical": true,
+      "detail": "0.499"
+    },
+    {
+      "check": "dropout p=0.8 temporal=True: marginal and persistence",
+      "status": "PASS",
+      "critical": true,
+      "detail": "marginal 0.801, P(miss|miss) 0.801"
+    },
+    {
+      "check": "noise temporal=True: unit variance and lag-1 correlation",
+      "status": "PASS",
+      "critical": true,
+      "detail": "corr 0.802"
+    },
+    {
+      "check": "false-positive slots alive half of the time (temporal=True)",
+      "status": "PASS",
+      "critical": true,
+      "detail": "0.500"
+    },
+    {
+      "check": "dropout p=0.8 temporal=False: marginal and persistence",
+      "status": "PASS",
+      "critical": true,
+      "detail": "marginal 0.801, P(miss|miss) 0.801"
+    },
+    {
+      "check": "noise temporal=False: unit variance and lag-1 correlation",
+      "status": "PASS",
+      "critical": true,
+      "detail": "corr 0.001"
+    },
+    {
+      "check": "false-positive slots alive half of the time (temporal=False)",
+      "status": "PASS",
+      "critical": true,
+      "detail": "0.499"
+    },
+    {
+      "check": "train: non-empty and finite",
+      "status": "PASS",
+      "critical": true,
+      "detail": "19633 samples"
+    },
+    {
+      "check": "val: non-empty and finite",
+      "status": "PASS",
+      "critical": true,
+      "detail": "2197 samples"
+    },
+    {
+      "check": "test: non-empty and finite",
+      "status": "PASS",
+      "critical": true,
+      "detail": "4669 samples"
+    },
+    {
+      "check": "split: scene sets are disjoint",
+      "status": "PASS",
+      "critical": true,
+      "detail": ""
+    },
+    {
+      "check": "alignment: row[instance, frame] points to that instance and frame",
+      "status": "PASS",
+      "critical": true,
+      "detail": ""
+    },
+    {
+      "check": "alignment: every prev link is the most recent earlier annotation",
+      "status": "PASS",
+      "critical": true,
+      "detail": ""
+    },
+    {
+      "check": "leakage (real data): perturbing all later annotations leaves inputs unchanged",
+      "status": "PASS",
+      "critical": true,
+      "detail": ""
+    },
+    {
+      "check": "future labels include objects that were absent at t",
+      "status": "PASS",
+      "critical": false,
+      "detail": "3945 object-frames in 256 test samples"
+    },
+    {
+      "check": "keyframe spacing close to 0.5 s",
+      "status": "PASS",
+      "critical": false,
+      "detail": "median 0.500, range [0.394, 0.751]"
+    },
+    {
+      "check": "ablation shuffle: padding untouched, positions permuted among valid tokens only, attributes kept",
+      "status": "PASS",
+      "critical": true,
+      "detail": ""
+    },
+    {
+      "check": "ablation no-velocity / count-only",
+      "status": "PASS",
+      "critical": true,
+      "detail": ""
+    },
+    {
+      "check": "geometry: clearance of separated squares",
+      "status": "PASS",
+      "critical": true,
+      "detail": ""
+    },
+    {
+      "check": "geometry: overlap gives zero clearance",
+      "status": "PASS",
+      "critical": true,
+      "detail": ""
+    },
+    {
+      "check": "geometry: crossing between waypoints is found only by interpolation",
+      "status": "PASS",
+      "critical": true,
+      "detail": ""
+    },
+    {
+      "check": "split provenance: every train sample belongs to a listed train scene",
+      "status": "PASS",
+      "critical": true,
+      "detail": "630 scenes"
+    },
+    {
+      "check": "split provenance: every val sample belongs to a listed val scene",
+      "status": "PASS",
+      "critical": true,
+      "detail": "70 scenes"
+    },
+    {
+      "check": "split provenance: every test sample belongs to a listed test scene",
+      "status": "PASS",
+      "critical": true,
+      "detail": "150 scenes"
+    },
+    {
+      "check": "noise reproducibility (same seed, identical inputs)",
+      "status": "PASS",
+      "critical": true,
+      "detail": ""
+    },
+    {
+      "check": "corrupted inputs finite; padded tokens zero",
+      "status": "PASS",
+      "critical": true,
+      "detail": ""
+    },
+    {
+      "check": "interpolated collision rate >= discrete for every sample",
+      "status": "PASS",
+      "critical": true,
+      "detail": ""
+    },
+    {
+      "check": "future evaluation is not capped at the model token count",
+      "status": "PASS",
+      "critical": true,
+      "detail": "up to 108 objects per frame"
+    },
+    {
+      "check": "checkpoint / configuration consistency",
+      "status": "PASS",
+      "critical": true,
+      "detail": "[]"
+    },
+    {
+      "check": "seeds: A_ego_mlp has >= 5 completed",
+      "status": "PASS",
+      "critical": true,
+      "detail": "5 completed"
+    },
+    {
+      "check": "seeds: B2_obj_tf_clean has >= 5 completed",
+      "status": "PASS",
+      "critical": true,
+      "detail": "5 completed"
+    },
+    {
+      "check": "seeds: C2_obj_tf_indep has >= 5 completed",
+      "status": "PASS",
+      "critical": true,
+      "detail": "5 completed"
+    },
+    {
+      "check": "seeds: T2_obj_tf_temporal has >= 5 completed",
+      "status": "PASS",
+      "critical": true,
+      "detail": "5 completed"
+    },
+    {
+      "check": "seeds: RT2_rel_tf_temporal has >= 5 completed",
+      "status": "PASS",
+      "critical": true,
+      "detail": "5 completed"
+    },
+    {
+      "check": "seeds: Z2_relzero_temporal has >= 5 completed",
+      "status": "PASS",
+      "critical": true,
+      "detail": "5 completed"
+    },
+    {
+      "check": "seeds: D2_deepsets_clean has >= 5 completed",
+      "status": "PASS",
+      "critical": true,
+      "detail": "5 completed"
+    },
+    {
+      "check": "seeds: D2_deepsets_temporal has >= 5 completed",
+      "status": "PASS",
+      "critical": true,
+      "detail": "5 completed"
+    },
+    {
+      "check": "seeds: R2_rel_tf_clean",
+      "status": "NOT_IMPLEMENTED",
+      "critical": false,
+      "detail": "optional experiment not run"
+    },
+    {
+      "check": "seeds: Z2_relzero_clean",
+      "status": "NOT_IMPLEMENTED",
+      "critical": false,
+      "detail": "optional experiment not run"
+    },
+    {
+      "check": "seeds: X1_obj_tf_novel",
+      "status": "NOT_IMPLEMENTED",
+      "critical": false,
+      "detail": "optional experiment not run"
+    },
+    {
+      "check": "seeds: X2_obj_tf_countonly",
+      "status": "NOT_IMPLEMENTED",
+      "critical": false,
+      "detail": "optional experiment not run"
+    },
+    {
+      "check": "seeds: X3_obj_tf_shuffle",
+      "status": "NOT_IMPLEMENTED",
+      "critical": false,
+      "detail": "optional experiment not run"
+    },
+    {
+      "check": "not a smoke run",
+      "status": "PASS",
+      "critical": true,
+      "detail": ""
+    },
+    {
+      "check": "evaluation complete",
+      "status": "PASS",
+      "critical": true,
+      "detail": "1230/1230"
+    },
+    {
+      "check": "evaluation cache matches current code and data",
+      "status": "PASS",
+      "critical": true,
+      "detail": ""
+    },
+    {
+      "check": "no duplicate result rows",
+      "status": "PASS",
+      "critical": true,
+      "detail": "0"
+    },
+    {
+      "check": "trajectory metrics finite in every row",
+      "status": "PASS",
+      "critical": true,
+      "detail": ""
+    },
+    {
+      "check": "no infinite values",
+      "status": "PASS",
+      "critical": true,
+      "detail": ""
+    },
+    {
+      "check": "safety metrics present in every row",
+      "status": "PASS",
+      "critical": true,
+      "detail": ""
+    },
+    {
+      "check": "trajectory denominators equal the sample count",
+      "status": "PASS",
+      "critical": true,
+      "detail": ""
+    },
+    {
+      "check": "safety denominators identical across rows",
+      "status": "PASS",
+      "critical": true,
+      "detail": "values [np.int64(4659)]"
+    },
+    {
+      "check": "few samples without any future object label",
+      "status": "PASS",
+      "critical": false,
+      "detail": "0.21% excluded from safety metrics"
+    },
+    {
+      "check": "all primary comparisons have Holm-adjusted p-values",
+      "status": "PASS",
+      "critical": true,
+      "detail": "36 of 36"
+    },
+    {
+      "check": "logged human trajectory has near-zero collision rate (ego-box calibration)",
+      "status": "PASS",
+      "critical": false,
+      "detail": "CR_avg=0.7655434012413025"
+    },
+    {
+      "check": "sensitivity analysis",
+      "status": "PASS",
+      "critical": false,
+      "detail": ""
+    },
+    {
+      "check": "dropout/ghost/correlation parameters calibrated to a real detector",
+      "status": "UNVERIFIABLE",
+      "critical": false,
+      "detail": "assumed values; no detector outputs used"
+    },
+    {
+      "check": "annotation-process causality (labels were made offline)",
+      "status": "UNVERIFIABLE",
+      "critical": false,
+      "detail": "outside the pipeline"
+    },
+    {
+      "check": "persistent tracker identity switches",
+      "status": "NOT_IMPLEMENTED",
+      "critical": false,
+      "detail": "only single-frame association corruption"
+    },
+    {
+      "check": "closed-loop safety / drivable area / static obstacles",
+      "status": "NOT_IMPLEMENTED",
+      "critical": false,
+      "detail": "open-loop, dynamic annotated objects only"
+    }
+  ]
+}
